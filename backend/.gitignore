@@ -1,0 +1,12 @@
+# Dependencies
+node_modules/
+
+# Environment variables
+.env
+.env.*
+
+# Prisma generated files (if using a custom output path)
+/src/generated/prisma
+
+# Logs
+*.log
